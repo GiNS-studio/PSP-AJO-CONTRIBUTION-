@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify Account</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h1>PSP</h1>
+            <p class="nav-link"><a href="index.html">Back</a></p>
+        </nav>
+    </header>
+
+    <div class="form-container">
+        <form class="profile-form">
+            <p class="Verify">Profile Verification</p>
+
+            <div class="profilePic" action="/upload" method="post" enctype="multipart/form-data">
+                <label for="profilePic">Upload Profile Picture:</label>
+                <!--Image Preview Above Input-->
+                <img id="avatarPreview"
+                    style="display: none; width: 120px; height: 120px; border-radius: 10px; margin: 10px auto;">
+                <input type="file" id="ProfilePic" onchange="previewAvatar(event)" accept="image/*" />
+
+                <p class="profilePic-button"><button type="submit">Upload</button></p>
+            </div>
+            <div class="form-class">
+                <div class="form-group">
+                    <label for="name">Surname:</label>
+                    <input type="text" class="form-input" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="name">First Name:</label>
+                    <input type="text" class="form-input" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="name">Other Name:</label>
+                    <input type="text" class="form-input" name="name" optional>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" class="form-input" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="Phone">Phone No:</label>
+                    <input type="Phone" class="form-input" name="Phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Date of Birth:</label>
+                    <input type="date" class="form-input" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Gender:</label>
+                    <input type="text" class="form-input" name="gender" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address:</label>
+                    <input type="text" class="form-input" name="Address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="occupation">Occupation:</label>
+                    <input type="text" class="form-input" name="Occupation" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="Next of Kin">Next of Kin:</label>
+                    <input type="text" class="form-input" name="Next of Kin" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="Phone">NOK Phone Number:</label>
+                    <input type="text" class="form-input" name="Phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="NIN">NIN:</label>
+                    <input type="Phone" class="form-input" name="NIN" required>
+                </div>
+
+                <div class="form-group">
+                    <form action="/upload" method="post" enctype="multipart/form-data">
+                        <label for="ID">Upload Valid ID:</label>
+                        <input type="file" class="profilePic" name="ProfilePic" accept="image/*"><br></br>
+                        <button type="submit">Upload</button>
+                    </form>
+                </div>
+                <button class="submit-button">Submit</button>
+            </div>
+
+
+    </div>
+    </form>
+    <!-- JAVASCRIPT FOR IMAGE PREVIEW
+    <script>
+        function previewAvatar(event) {
+            const file =
+                event.target.files[0];
+            const preview =
+                document.getElementById('avatarPreview');
+
+            if (file) {
+                preview.src =
+                    URL.createObjectURL(file);
+                preview.style.display = 'block';
+            }
+
+        }
+-->
+
+    </script>
+
+</body>
+
+<style>
+    * {
+        margin: o;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html {
+        font-size: 62.5%;
+    }
+
+    body {
+        font-size: 26px;
+        font-weight: bold;
+        height: 100vh;
+        font-family: sans-serif;
+        background-color: #ccc;
+        background: linear-gradient(135deg, #6a1b9a 0%, #6a1b9a 33.33%, #9c27b0 33.33%, #9c27b0 66.66%, #ce93d8 66.66%, #ce93d8 66.66%);
+
+    }
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 30px;
+        margin-right: 50px;
+        margin-left: 50px;
+        font-family: arial, sans-serif;
+        font-size: 25px;
+        margin-top: -1.5rem;
+        align-items: center;
+    }
+
+    h1 {
+        color: white;
+    }
+
+    .nav-link a {
+        text-decoration: none;
+        background-color: purple;
+        padding: 5px 15px 5px 15px;
+        color: #fff;
+        border-radius: 8px;
+        margin-bottom: 20px;
+    }
+
+    .nav-link a:hover,
+    a:active {
+        background-color: rgb(212, 12, 212);
+        transition: color 0.8s;
+
+    }
+
+    .profilePic {
+        margin: 0 auto;
+        max-width: 300px;
+        text-align: center;
+    }
+
+    .profilePic-button {
+        margin-top: 10px;
+    }
+
+    .profile-form {
+        max-width: 60rem;
+        margin: 0 auto;
+        padding: 10rem;
+        text-align: center;
+        background-color: #f9f9f9;
+        border-top--radius: 1.5rem;
+        font-size: 20px;
+
+    }
+
+    .form-class {
+        line-height: 1.8;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2rem;
+        justify-content: flex-start;
+        width: 100%;
+        max-width: 100%;
+        min-width: 15rem;
+        padding-top: 1rem;
+    }
+
+    /* input [type="text"],
+    input [type="email"],
+    input [type="date"],
+    input [type="file"]*/
+    .form-input {
+        padding: 7px;
+        font-size: 14px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        width: 100%;
+        flex: 1 1 40%;
+    }
+
+    .form-group {
+        display: flex;
+        align-items: center;
+        flex: 1 1 45%;
+
+    }
+
+    /* .form-container {
+
+        padding-top: 35px;
+        padding-bottom: 35px;
+        box-sizing: border-box;
+        max-width: 100%;
+        margin: 0 auto;
+        border-radius: 8px;
+        min-width: 1;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.8);
+
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        flex-wrap: wrap;
+
+    }*/
+
+    label {
+        white-space: nowrap;
+        font-weight: bold;
+    }
+
+    input,
+    textarea {
+        flex: 1;
+        padding: 0.8rem;
+        font-size: 1rem;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+
+    .submit-button {
+        width: 50%;
+        padding: 1.6rem;
+        font-size: 1.2rem;
+        background-color: purple;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        margin: 0 auto;
+        font-weight: bold;
+    }
+
+    .submit-button:hover,
+    .submit-button:active {
+        background-color: #eee;
+        color: rgb(73, 69, 69);
+        cursor: pointer;
+        font-weight: bold;
+        transition: color 0.8s;
+    }
+
+    .Verify {
+        font-size: 35px;
+        color: white;
+        background: 100px purple;
+        border-radius: 25px;
+        padding: 8px 20px;
+        width: fit-content;
+        margin: 20px auto;
+    }
+</style>
+
+</html>

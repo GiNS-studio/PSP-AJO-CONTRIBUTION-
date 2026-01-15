@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join a group</title>
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="logo">PSP</h1>
+    </header>
+    <section class="group-ads-container">
+        <div class="head">
+            <h2>Available Contribution Groups</h2>
+            <p>Explore active contribution plans and join one that fits your goals</p>
+        </div>
+        <!--Search and Filter-->
+        <div class="search-filter">
+            <input type="text" placeholder="Search Groups" />
+            <select>
+                <option>All Categories</option>
+                <!--Categories will be injected here-->
+            </select>
+        </div>
+
+        <!--Group Cards (dynamic from backend)-->
+        <div class="group-cards-wrapper">
+            <!--Each card below will be generated via backend loop-->
+
+            <div class="group-card-1">
+                <h3>Group Name</h3>
+                <p>Contribution Amount:</p>
+                <p>Members:</p>
+                <p>Frequency:</p>
+                <p>Slots left: </p>
+                <!--more cards-->
+                <button>Join Group</button>
+            </div>
+
+            <!-- <div class="group-card-2">
+                <h3>Group Name</h3>
+                <p>Contribution:....../week</p>
+                <p>Slots left: </p>
+                <!--more cards-->
+            <!-- <button>Join Group</button>
+        </div>
+
+        <div class="group-card-3">
+            <h3>Group Name</h3>
+            <p>Contribution:....../week</p>
+            <p>Slots left: </p>
+            <!--more cards-->
+            <!-- <button>Join Group</button>
+        </div>
+
+        <div class="group-card-4">
+            <h3>Group Name</h3>
+            <p>Contribution:....../week</p>
+            <p>Slots left: </p>
+            <!--more cards-->
+            <!--<button>Join Group</button>
+        </div>-->
+
+
+            <!--Optional: Pagination/Load More-->
+            <!-- <div class="pagination">
+            <button>Load More</button>
+        </div>-->
+
+    </section>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: 62.5%;
+        }
+
+        .header {
+            color: purple;
+            font-size: 2.5rem;
+            font-family: sans-serif;
+            padding: 0 4.8rem;
+            margin-top: 2.5rem;
+        }
+
+        .group-ads-container {
+            padding: 0 4.8rem;
+            font-size: 26px;
+            font-weight: bold;
+            height: 100vh;
+            font-family: sans-serif;
+
+            /*background: linear-gradient(135deg, #6a1b9a 0%, #6a1b9a 33.33%, #9c27b0 33.33%, #9c27b0 66.66%, #ce93d8 66.66%, #ce93d8 66.66%);*/
+
+        }
+
+        h2 {
+            font-size: 5rem;
+        }
+
+        .head {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .head p {
+            font-size: 2rem;
+        }
+
+        .search-filter {
+            display: flex;
+            gap: 4rem;
+            align-items: center;
+            justify-content: center;
+            margin-top: 3rem;
+
+        }
+
+        input {
+            padding: 10px 80px 10px 20px;
+            border-radius: 8px;
+            font-size: 1.7rem;
+
+        }
+
+        select {
+            padding: 10px 80px 10px 20px;
+            border-radius: 8px;
+            font-size: 1.7rem;
+        }
+
+
+        .group-cards-wrapper {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3rem;
+            margin-top: 0.2rem;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 4rem;
+        }
+
+
+        .group-card-1 {
+            background-color: #fff;
+            padding: 2rem 4rem;
+            border-radius: 8px;
+            margin-top: 0.01rem;
+            padding-left: 6px;
+            padding-right: 6px;
+
+        }
+
+        .group-card-1 p {
+            font-size: 1.8rem;
+            color: rgb(41, 39, 39);
+        }
+
+        /* .group-card-2 {
+            background-color: #fff;
+            padding: 2rem 4rem;
+        }
+
+        .group-card-3 {
+            background-color: #fff;
+            padding: 2rem 4rem;
+        }
+
+        .group-card-4 {
+            background-color: #fff;
+            padding: 2rem 4rem;
+        }*/
+
+
+        button {
+            font-size: 3rem;
+            background-color: purple;
+            border-radius: 8px;
+            color: #fff;
+            cursor: pointer;
+            border: none;
+            margin-top: 1.6rem;
+            padding: 0.2rem 0.4rem;
+        }
+
+        button:hover {
+            background-color: rgb(212, 12, 212);
+            color: #fff;
+
+        }
+
+        .pagination
+    </style>
+
+</body>
+
+</html>
